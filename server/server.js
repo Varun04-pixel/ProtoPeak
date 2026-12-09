@@ -8,6 +8,7 @@ import authRoutes from './routes/authRoutes.js';
 import aiRoutes from './routes/aiRoutes.js';
 
 dotenv.config();
+console.log('AI key loaded:', Boolean(process.env.AI_API_KEY?.trim()));
 
 const app = express();
 // Render forwards the client IP through one trusted reverse proxy.
