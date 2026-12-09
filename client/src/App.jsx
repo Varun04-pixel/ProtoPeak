@@ -9,6 +9,7 @@ import FeedPage from './components/pages/Feed.jsx';
 import LoginPage from './components/pages/LoginPage.jsx';
 import SignupPage from './components/pages/SignupPage.jsx';
 import Msg from './components/pages/Msg.jsx';
+import ChatWidget from './components/ChatWidget.jsx';
 
 function normalizeStartup(item) {
   return {
@@ -151,6 +152,7 @@ export default function App() {
           element={<Msg startups={startups} currentUser={currentUser} />}
         />
       </Routes>
+      <ChatWidget />
     </BrowserRouter>
   );
 }
